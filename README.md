@@ -1,6 +1,6 @@
-# Zelda React Compendium – Demo
+# Zelda React App – Demo
 
-Aplicació web inspirada en el **Hyrule Compendium** de *The Legend of Zelda: Breath of the Wild*.
+Aplicació web inspirada en el [**Hyrule Compendium demo**](https://github.com/gadhagod/Hyrule-Compendium-Demo) sobre  *The Legend of Zelda: Breath of the Wild*.
 
 Aquest repositori conté únicament la **build de producció** de l'aplicació (`dist/`) amb l'objectiu de mostrar el funcionament de la interfície i servir com a **exemple de referència docent**.
 
@@ -8,9 +8,7 @@ L'objectiu és mostrar **l'estratègia de desenvolupament i l'arquitectura del f
 
 ---
 
-# Badges
-
-![React](https://img.shields.io/badge/React-18-blue?logo=react)
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
 ![Vite](https://img.shields.io/badge/Vite-build-purple?logo=vite)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-UI-7952B3?logo=bootstrap)
@@ -18,21 +16,12 @@ L'objectiu és mostrar **l'estratègia de desenvolupament i l'arquitectura del f
 
 ---
 
-# Captura de la interfície
+# Captures de la interfície
 
-*(Afegir una captura del layout principal de l'aplicació)*
 
-Exemple:
-
-```
-/docs/screenshot-grid.png
-```
-
-En GitHub es mostrarà automàticament:
-
-```md
 ![Interfície del compendium](docs/screenshot-grid.png)
-```
+
+![Interfície detall](docs/screenshot-view-detail.png)
 
 Aquest tipus de captura permet veure:
 
@@ -163,13 +152,13 @@ serve dist
 
 # Requisits
 
-Aquesta aplicació funciona com a **client d'una API REST**.
+Aquesta aplicació funciona com a **client** de l' [API REST Zelda](https://github.com/jselga/APIRestFullZelda). Utilitzada durant el curs.
 
-Per tant, per utilitzar totes les funcionalitats CRUD cal disposar d'un backend compatible.
+Per tant, per utilitzar totes les funcionalitats CRUD cal tenir el backend compatible funcionant
 
 Sense backend:
 
-- la interfície es carregarà correctament
+- la interfície no es carregarà correctament
 - algunes operacions poden retornar errors
 
 ---
@@ -202,5 +191,5 @@ L'objectiu és que els alumnes puguin:
 
 Aquesta versió del repositori conté únicament la **build final** de l'aplicació.
 
-El codi font complet es pot utilitzar en un context docent per analitzar l'arquitectura del projecte i la manera de treballar amb un frontend modern.
+El codi font complet es revelarà més endavant a mode d'exemple
 
